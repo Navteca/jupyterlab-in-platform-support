@@ -16,6 +16,10 @@ test('should emit an activation console message', async ({ page }) => {
   await page.goto();
 
   expect(
-    logs.filter(s => s === 'JupyterLab extension jupyterlab-in-platform-support is activated!')
+    logs.filter(
+      s =>
+        s ===
+        'JupyterLab extension jupyterlab-in-platform-support is activated!'
+    )
   ).toHaveLength(1);
 });
