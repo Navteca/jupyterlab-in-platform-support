@@ -1,6 +1,6 @@
 # jupyterlab_in_platform_support
 
-[![Github Actions Status](https://github.com/Navteca/jupyterlab-in-platform-support/workflows/Build/badge.svg)](https://github.com/Navteca/jupyterlab-in-platform-support/actions/workflows/build.yml)[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/github_username/jupyterlab-in-platform-support/main?urlpath=lab)
+[![Github Actions Status](https://github.com/Navteca/jupyterlab-in-platform-support/workflows/Build/badge.svg)](https://github.com/Navteca/jupyterlab-in-platform-support/actions/workflows/build.yml)[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Navteca/jupyterlab-in-platform-support/release%2Fjupyterlab-v3.x?urlpath=lab)
 A JupyterLab extension.
 
 This extension is composed of a Python package named `jupyterlab_in_platform_support`
@@ -128,7 +128,7 @@ jlpm test
 
 #### Integration tests
 
-This extension uses [Playwright](https://playwright.dev/docs/intro/) for the integration tests (aka user level tests).
+This extension uses [Playwright](https://playwright.dev/docs/intro) for the integration tests (aka user level tests).
 More precisely, the JupyterLab helper [Galata](https://github.com/jupyterlab/jupyterlab/tree/master/galata) is used to handle testing the extension in JupyterLab.
 
 More information are provided within the [ui-tests](./ui-tests/README.md) README.
