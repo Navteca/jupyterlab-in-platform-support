@@ -1,11 +1,11 @@
 import { ISettingRegistry } from '@jupyterlab/settingregistry';
 
-interface Settings {
+interface ISettings {
   atlasId: string;
   chatlasURL: string;
 }
 
-export function loadSettings(setting: ISettingRegistry.ISettings): Settings {
+export function loadSettings(setting: ISettingRegistry.ISettings): ISettings {
   // Read the settings and convert to the correct type
   const atlasId = (setting.get('atlasId-ips').composite as string) || '';
   const chatlasURL = (setting.get('chatlasURL-ips').composite as string) || '';
