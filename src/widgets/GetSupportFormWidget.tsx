@@ -1,21 +1,20 @@
-import { ReactWidget } from "@jupyterlab/apputils";
+import { ReactWidget } from '@jupyterlab/apputils';
 import React from 'react';
-import GetSupportFormComponent from '../components/GetSupportFormComponent'
+import GetSupportFormComponent from '../components/GetSupportFormComponent';
 
 interface IUserInfo {
-    username: string;
+  username: string;
 }
 
 export class GetSupportFormWidget extends ReactWidget {
-    userInfo: IUserInfo;
+  userInfo: IUserInfo;
 
-    constructor(userInfo: IUserInfo) {
-        super()
-        this.userInfo = userInfo
-    }
+  constructor(userInfo: IUserInfo) {
+    super();
+    this.userInfo = userInfo;
+  }
 
-    render(): JSX.Element {
-        return <GetSupportFormComponent userInfo={this.userInfo} />
-    }
+  render(): JSX.Element {
+    return <GetSupportFormComponent userInfo={this.userInfo} />;
+  }
 }
-
